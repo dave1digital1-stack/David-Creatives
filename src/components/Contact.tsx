@@ -57,7 +57,8 @@ export default function Contact() {
               </div>
               <div>
                 <div className="text-xs text-white/40 uppercase tracking-widest mb-1">WhatsApp</div>
-                <div className="text-lg font-bold">+1 (234) 567-890</div>
+                <div className="text-lg font-bold">+1 6042832118</div>
+                <div className="text-lg font-bold">+63 968 600 7687</div>
               </div>
             </div>
 
